@@ -1,0 +1,3 @@
+[submodule "granyproc"]
+	path = granyproc
+	url = git@github.com:mauropesu/Granyproc.git
